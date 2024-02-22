@@ -3,4 +3,8 @@
 
 ## 목차
 1. Commit Message Convension
-2. Pull Requeset Message Convension
+2. Pull Request Message Convension
+
+## 1. Commit Message Convension
+
+## 2. Pull Request Message Convension
