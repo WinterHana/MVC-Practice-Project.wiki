@@ -1,11 +1,6 @@
 # MVC-Practice-Project Wiki
 개발 시 참고할 사항을 정리해둔 Wiki입니다. 추가 기능에 대한 설계도 정리했습니다.
 
-## 목차
-1. Commit Message Convension
-2. Pull Request Message Convension
-3. Git Branching Strategy : Github flow
-
 ## 1. Commit Message Convension
 [참고한 레퍼런스](https://velog.io/@msung99/Git-Commit-Message-Convension)
 ```
