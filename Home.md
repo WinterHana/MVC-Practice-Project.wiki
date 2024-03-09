@@ -83,3 +83,8 @@ footer [#issueNumber]         // 꼬리말
 
 ### Branch name convension
 > [tag]/[#issueNumber]/[구현할 내용]
+
+## 4. 코드 컨벤션 주의점
+### 1. Naming
+- VO 객체는 'VO'를 제외하고 이름을 짓는다
+> 예시 : UserVO user = new UserVO();
