@@ -33,7 +33,9 @@
 [참고한 레퍼런스 - 1](https://kimvampa.tistory.com/211)
 
 [참고한 레퍼런스 - 2](https://cbn1218.tistory.com/35)
+### 1. DB 설계
 
+![ERD ver 1 2](https://github.com/WinterHana/MVC-Practice-Project/assets/102120762/28ea84a8-6969-4b98-a3f9-ed444a0c0a08)
 ## 3. 돈을 이용한 구입 설계
 ### 1) 필요 기능
 - [ ] Users Table, UserVO 수정 -> int credit 추가
