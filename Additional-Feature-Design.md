@@ -29,14 +29,18 @@
 1. Transaction에 `prod_count`, Product에 `count` column을 추가함
 2. 장바구니 설계를 위해 테이블 간의 관계는 나중에 바꿀 예정
 
-## 2. 돈을 이용한 구입 설계
+## 2. 이미지 파일 업로드 설계
+[참고한 레퍼런스](https://kimvampa.tistory.com/211)
+
+
+## 3. 돈을 이용한 구입 설계
 ### 1) 필요 기능
 - [ ] Users Table, UserVO 수정 -> int credit 추가
 - [ ] 물건 구입에 대한 알고리즘 구현
     - [ ] 물건 구매 시 자신의 Credit 감소, admin의 Credit 감소
     - [ ] 흠흐밍흠흠흐밍
 
-## 3. 장바구니 설계
+## 4. 장바구니 설계
 
 
-## 4. 상호작용 설계
+## 5. 상호작용 설계
