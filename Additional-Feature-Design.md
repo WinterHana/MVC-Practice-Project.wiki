@@ -30,8 +30,8 @@
 2. 장바구니 설계를 위해 테이블 간의 관계는 나중에 바꿀 예정
 
 ## 2. 이미지 파일 업로드 설계
-[참고한 레퍼런스](https://kimvampa.tistory.com/211)
-
+[참고한 레퍼런스 - 1](https://kimvampa.tistory.com/211)
+[참고한 레퍼런스 - 2](https://cbn1218.tistory.com/35)
 
 ## 3. 돈을 이용한 구입 설계
 ### 1) 필요 기능
