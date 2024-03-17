@@ -29,19 +29,25 @@
 1. Transaction에 `prod_count`, Product에 `count` column을 추가함
 2. 장바구니 설계를 위해 테이블 간의 관계는 나중에 바꿀 예정
 
-## 2. 이미지 파일 업로드 설계
+## 2. 이미지 파일 업로드, 최근 본 상품 목록 개선
 [참고한 레퍼런스 - 1](https://kimvampa.tistory.com/211)
 
 [참고한 레퍼런스 - 2](https://cbn1218.tistory.com/35)
-### 1. DB 설계
-
+### 1) DB 설계
 ![ERD ver 1 2](https://github.com/WinterHana/MVC-Practice-Project/assets/102120762/28ea84a8-6969-4b98-a3f9-ed444a0c0a08)
+
+1. Product의 image_file에 대한 내용을 productImage Table로 옮기기
+
+### 2) 필요 기능
+- [ ] 이미지 업로드가 가능하도록 하기
+    - [ ] 이미지 업로드한 결과가 바로 반영되도록 하기
+- [ ] 최근 본 상품 5개가 왼쪽 레이아웃에 바로 반영되도록 하기
+
 ## 3. 돈을 이용한 구입 설계
 ### 1) 필요 기능
 - [ ] Users Table, UserVO 수정 -> int credit 추가
 - [ ] 물건 구입에 대한 알고리즘 구현
     - [ ] 물건 구매 시 자신의 Credit 감소, admin의 Credit 감소
-    - [ ] 흠흐밍흠흠흐밍
 
 ## 4. 장바구니 설계
 
