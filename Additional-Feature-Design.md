@@ -34,9 +34,10 @@
 
 [참고한 레퍼런스 - 2](https://cbn1218.tistory.com/35)
 ### 1) DB 설계
-![ERD ver 1 2](https://github.com/WinterHana/MVC-Practice-Project/assets/102120762/28ea84a8-6969-4b98-a3f9-ed444a0c0a08)
+![ERD ver 1 2](https://github.com/WinterHana/MVC-Practice-Project/assets/102120762/0bfc1a5a-0f42-4af8-b71e-b74ba7e264f0)
 
-1. Product의 image_file에 대한 내용을 productImage Table로 옮기기
+- Product의 image_file에 대한 내용을 productImage Table로 옮기기
+- product의 manufacture_day를 VARCHAR(2)에서 DATE로 변경
 
 ### 2) 필요 기능
 - [ ] 이미지 업로드가 가능하도록 하기
