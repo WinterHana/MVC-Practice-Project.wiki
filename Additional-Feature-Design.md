@@ -26,18 +26,20 @@
 ### 3) DB 구조
 ![image](https://github.com/WinterHana/MVC-Practice-Project/assets/102120762/ce4da9ac-95e5-46ed-8bd6-d3b70e8cf94d)
 
-1. Transaction에 `prod_count`, Product에 `count` column을 추가함
-2. 장바구니 설계를 위해 테이블 간의 관계는 나중에 바꿀 예정
+- Transaction에 `prod_count`, Product에 `count` column을 추가함
+- 장바구니 설계를 위해 테이블 간의 관계는 나중에 바꿀 예정
 
 ## 2. 편의 기능 추가
 [참고한 레퍼런스 - 1](https://kimvampa.tistory.com/211)
 
 [참고한 레퍼런스 - 2](https://cbn1218.tistory.com/35)
 ### 1) DB 설계
-![ERD ver 1 2](https://github.com/WinterHana/MVC-Practice-Project/assets/102120762/0bfc1a5a-0f42-4af8-b71e-b74ba7e264f0)
+
+![ERD ver 1 2](https://github.com/WinterHana/MVC-Practice-Project/assets/102120762/7f83c71d-a90f-4407-b098-561eff5d974a)
 
 - Product의 image_file에 대한 내용을 productImage Table로 옮기기
 - product의 manufacture_day를 VARCHAR(2)에서 DATE로 변경
+- product의 image_file column 삭제
 
 ### 2) 필요 기능
 - [ ] 이미지 업로드가 가능하도록 하기
